@@ -98,3 +98,7 @@ Session.vim
 
 # ----- OS -----
 Thumbs.db
+
+# ----- Editor -----
+# Vim session files
+.session

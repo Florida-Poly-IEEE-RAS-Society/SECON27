@@ -14,17 +14,17 @@ Autonomous robot races 3 laps on a 4x8 ft oval track, makes one pit stop to swap
 
 | Doc                              | What it covers                                                           |
 | -------------------------------- | ------------------------------------------------------------------------ |
-| [field.md](field.md)             | Field dimensions, zones, paint colors, obstacle placement, tolerances    |
-| [scoring.md](scoring.md)         | Full points table, speed bonus math, max score breakdown                 |
-| [materials.md](materials.md)     | Bill of materials, prices, paint codes, center line method               |
-| [robot-specs.md](robot-specs.md) | Size constraints, autonomy rules, tire carry, flag mechanism, inspection |
-| [pit-stop.md](pit-stop.md)       | Die roll table, pit sequence, tire exchange rules, 75% in rule           |
-| [pre-match.md](pre-match.md)     | Field and technician setup checklists, randomization rules               |
-| [match-play.md](match-play.md)   | Start trigger, race flow, flag raising, timer rules                      |
-| [post-match.md](post-match.md)   | Shutdown procedure, auto-shutoff, retrieval rules                        |
-| [apriltags.md](apriltags.md)     | Tag specs, ID to pit spot mapping, detection tips                        |
-| [penalties.md](penalties.md)     | Yellow and Red card triggers, scoring impacts                            |
-| [faq.md](faq.md)                 | Common questions, update with Q&A responses as they come in              |
+| [field.md](./docs/rules/field.md)             | Field dimensions, zones, paint colors, obstacle placement, tolerances    |
+| [scoring.md](./docs/rules/scoring.md)         | Full points table, speed bonus math, max score breakdown                 |
+| [materials.md](./docs/rules/materials.md)     | Bill of materials, prices, paint codes, center line method               |
+| [robot-specs.md](./docs/rules/robot-specs.md) | Size constraints, autonomy rules, tire carry, flag mechanism, inspection |
+| [pit-stop.md](./docs/rules/pit-stop.md)       | Die roll table, pit sequence, tire exchange rules, 75% in rule           |
+| [pre-match.md](./docs/rules/pre-match.md)     | Field and technician setup checklists, randomization rules               |
+| [match-play.md](./docs/rules/match-play.md)   | Start trigger, race flow, flag raising, timer rules                      |
+| [post-match.md](./docs/rules/post-match.md)   | Shutdown procedure, auto-shutoff, retrieval rules                        |
+| [apriltags.md](./docs/rules/apriltags.md)     | Tag specs, ID to pit spot mapping, detection tips                        |
+| [penalties.md](./docs/rules/penalties.md)     | Yellow and Red card triggers, scoring impacts                            |
+| [faq.md](./docs/rules/faq.md)                 | Common questions, update with Q&A responses as they come in              |
 
 ---
 
